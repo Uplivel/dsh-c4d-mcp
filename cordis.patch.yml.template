@@ -1,0 +1,19 @@
+- insert:
+    - id: c4d-mcp
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: c4d
+        transport: stdio
+        command: /usr/bin/python3
+        args: ['{{ROOT}}/server.py']
+        cwd: '{{ROOT}}'
+        env:
+          PATH: '/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/opt/homebrew/bin'
+          HOME: '{{HOME}}'
+          C4D_MCP_PORT: '18765'
+          C4D_MCP_AUTO_LAUNCH: '1'
+          C4D_MCP_LAUNCH_TIMEOUT: '90'
+          C4D_APP_PATH: '{{C4D_EXE}}'
+          PYTHONUNBUFFERED: '1'
+        startupTimeoutMs: 15000
+        toolCallTimeoutMs: 300000

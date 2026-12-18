@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cinema 4D MCP 桥接",
+    "description": "连接本机实时控制 MCP 服务器，让智能体可以创建、编辑、渲染场景并执行完整 Cinema 4D 2024 Python API 脚本；需要时会自动启动 Cinema 4D。"
+  }
+}

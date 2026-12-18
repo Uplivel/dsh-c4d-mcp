@@ -1,0 +1,5 @@
+cordis.patch.yml
+__pycache__/
+*.pyc
+.DS_Store
+test-artifacts/

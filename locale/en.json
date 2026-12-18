@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cinema 4D MCP bridge",
+    "description": "Connects a local live-control MCP server so the agent can build, edit, render, and script Cinema 4D 2024 scenes with full Python API access; Cinema 4D launches on demand."
+  }
+}
